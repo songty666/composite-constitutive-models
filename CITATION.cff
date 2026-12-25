@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+title: "Composite Structure Material Constitutive Generator (STY Constitutive Models)"
+message: "If you use this software in your academic publications or research reports, please cite this tool alongside the original model references displayed at the bottom of each model page."
+type: software
+version: "2.3"
+date-released: "2026-12-25"
+license: MIT
+repository-code: "https://github.com/songty666/composite-constitutive-models"
+url: "https://songty666.github.io/composite-constitutive-models/"
+authors:
+  - family-names: "Song"
+    given-names: "Tian-Yi"
+    affiliation: "College of Architecture and Civil Engineering, Beijing University of Technology (CACE, BJUT)"
+keywords:
+  - composite structures
+  - CFST
+  - constitutive models
+  - ABAQUS
+  - fire engineering
+  - steel-concrete interface
+  - high temperature
+references:
+  - type: book
+    title: "Concrete-Filled Steel Tubular Structures—Theory and Practice (Fourth Edition)"
+    authors:
+      - family-names: "Han"
+        given-names: "Lin-Hai"
+    year: 2022
+    publisher:
+      name: "China Science Publishing & Media Ltd. (CSPM)"
+      city: "Beijing"
+  - type: book
+    title: "Fire Safety Design Theory of Steel-Concrete Composite Structures (Third Edition)"
+    authors:
+      - family-names: "Han"
+        given-names: "Lin-Hai"
+      - family-names: "Song"
+        given-names: "Tian-Yi"
+      - family-names: "Zhou"
+        given-names: "Kan"
+    year: 2022
+    publisher:
+      name: "China Science Publishing & Media Ltd. (CSPM)"
+      city: "Beijing"
